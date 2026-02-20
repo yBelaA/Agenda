@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agenda de Contatos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>📱 Agenda de Contatos</h1>
+        
+        <!-- Campo de filtro -->
+        <div class="filtro-section">
+            <label for="filtro">🔍 Filtrar contatos:</label>
+            <input type="text" id="filtro" placeholder="Digite o nome para filtrar..." disabled>
+            <small class="obs">*Campo desabilitado (versão estática)</small>
+        </div>
+
+        <!-- Formulário de cadastro -->
+        <div class="cadastro-section">
+            <h2>Novo Contato</h2>
+            <form id="formContato">
+                <div class="form-group">
+                    <label for="nome">Nome:</label>
+                    <input type="text" id="nome" placeholder="Digite o nome completo" disabled>
+                </div>
+                <div class="form-group">
+                    <label for="email">E-mail:</label>
+                    <input type="email" id="email" placeholder="Digite o e-mail" disabled>
+                </div>
+                <div class="form-group">
+                    <label for="telefone">Telefone:</label>
+                    <input type="tel" id="telefone" placeholder="(00) 00000-0000" disabled>
+                </div>
+                <button type="submit" class="btn-salvar" disabled>Salvar Contato</button>
+                <small class="obs">*Campos desabilitados (versão estática)</small>
+            </form>
+        </div>
+
+        <!-- Total de contatos -->
+        <div class="total-contatos">
+            <h3>Total de contatos: <span class="contador">5</span></h3>
+        </div>
+
+        <!-- Tabela de contatos -->
+        <div class="tabela-section">
+            <table id="tabelaContatos">
+                <thead>
+                    <tr>
+                        <th>Nome</th>
+                        <th>E-mail</th>
+                        <th>Telefone</th>
+                        <th>Ações</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- Contato 1 -->
+                    <tr>
+                        <td>João Silva</td>
+                        <td>joao.silva@email.com</td>
+                        <td>(11) 98765-4321</td>
+                        <td class="acoes">
+                            <button class="btn-editar">Editar</button>
+                            <button class="btn-excluir">Excluir</button>
+                        </td>
+                    </tr>
+                    
+                    <!-- Contato 2 -->
+                    <tr>
+                        <td>Maria Santos</td>
+                        <td>maria.santos@email.com</td>
+                        <td>(21) 97654-3210</td>
+                        <td class="acoes">
+                            <button class="btn-editar">Editar</button>
+                            <button class="btn-excluir">Excluir</button>
+                        </td>
+                    </tr>
+                    
+                    <!-- Contato 3 -->
+                    <tr>
+                        <td>Carlos Oliveira</td>
+                        <td>carlos.oliveira@email.com</td>
+                        <td>(31) 96543-2109</td>
+                        <td class="acoes">
+                            <button class="btn-editar">Editar</button>
+                            <button class="btn-excluir">Excluir</button>
+                        </td>
+                    </tr>
+                    
+                    <!-- Contato 4 -->
+                    <tr>
+                        <td>Ana Paula Lima</td>
+                        <td>ana.lima@email.com</td>
+                        <td>(41) 95432-1098</td>
+                        <td class="acoes">
+                            <button class="btn-editar">Editar</button>
+                            <button class="btn-excluir">Excluir</button>
+                        </td>
+                    </tr>
+                    
+                    <!-- Contato 5 -->
+                    <tr>
+                        <td>Pedro Henrique</td>
+                        <td>pedro.henrique@email.com</td>
+                        <td>(51) 94321-0987</td>
+                        <td class="acoes">
+                            <button class="btn-editar">Editar</button>
+                            <button class="btn-excluir">Excluir</button>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- Versão com filtro aplicado (exemplo visual) -->
+        <div class="exemplo-filtro">
+            <h3>🔍 Exemplo com filtro "Maria":</h3>
+            <table class="tabela-exemplo">
+                <thead>
+                    <tr>
+                        <th>Nome</th>
+                        <th>E-mail</th>
+                        <th>Telefone</th>
+                        <th>Ações</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Maria Santos</td>
+                        <td>maria.santos@email.com</td>
+                        <td>(21) 97654-3210</td>
+                        <td class="acoes">
+                            <button class="btn-editar">Editar</button>
+                            <button class="btn-excluir">Excluir</button>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- Observação sobre a versão estática -->
+        <div class="obs-geral">
+            <p>⚠️ Esta é uma versão estática da agenda (apenas HTML e CSS).</p>
+            <p>Para ter funcionalidades completas (cadastrar, filtrar, editar, excluir e salvar no localStorage), é necessário adicionar JavaScript.</p>
+        </div>
+    </div>
+</body>
+</html>
